@@ -1,0 +1,6 @@
+MonitorIP embarque des composants libres, non modifiés :
+- Python (licence PSF) : https://www.python.org
+- Qt et PySide6 (LGPL v3) : https://www.qt.io - sources : https://download.qt.io ; Qt WebEngine contient Chromium (BSD et autres).
+- NSS / NSPR (MPL 2.0), bibliothèques X.Org et xcb (MIT), Kerberos MIT - version Linux uniquement.
+- Liste des fabricants : registre OUI de l'IEEE.
+Les bibliothèques Qt sont des fichiers séparés, remplaçables par une version compatible.

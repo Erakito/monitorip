@@ -1,0 +1,12 @@
+# Données des clients : ne jamais publier
+*.db
+*.db-*
+*.db.import
+*.xlsx
+journal.txt
+
+# Installateurs : publiés dans les Releases
+dist/
+
+__pycache__/
+*.pyc
